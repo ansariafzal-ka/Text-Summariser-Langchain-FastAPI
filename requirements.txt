@@ -1,0 +1,16 @@
+# AI Libraries
+langchain
+langchain-core
+langchain-openai
+
+# FastAPI Libraries
+fastapi
+uvicorn
+cryptography
+
+# SQL Libraries
+sqlalchemy
+pymysql
+
+# ENV Libraries
+python-dotenv
